@@ -1,0 +1,58 @@
+body {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+}
+
+.paper {
+  background-color: #f0f4f8;
+  width: 1200px;
+  height: 650px;
+  border-radius: 20px;
+  box-shadow: #575353 0px 5px 10px;
+}
+.header {
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  border-bottom: 3px solid #575353;
+}
+
+.image {
+  height: 120px;
+  width: 120px;
+  border-radius: 50%;
+  margin: 15px;
+  margin-left: 40px;
+}
+
+.judul p {
+  font-size: large;
+}
+
+.profile {
+  margin-left: 40px;
+  margin-right: 40px;
+  padding-bottom: 20px;
+  border-bottom: 3px solid #575353;
+}
+/* 
+.profile h3 {
+  margin-left: 20px;
+} */
+
+.profile table {
+  margin-left: 15px;
+}
+
+.pendidikan {
+  margin-left: 40px;
+  margin-right: 40px;
+  border-bottom: 3px solid #575353;
+}
+
+.pengalaman {
+  margin-left: 40px;
+  margin-right: 40px;
+}
